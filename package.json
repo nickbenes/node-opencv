@@ -10,7 +10,7 @@
   "version": "3.0.1",
   "devDependencies": {
     "tape": "^3.0.0",
-    "aws-sdk": "~2.1.20",
+    "aws-sdk": "~2.1693.0",
     "glob": "^5.0.3",
     "request": "^2.44.0"
   },
